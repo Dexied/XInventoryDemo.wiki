@@ -30,3 +30,20 @@ Great, now you can see the list of functions you need to override in your charac
 
 * ![image](https://user-images.githubusercontent.com/33525453/172956620-e6c2c764-9b6e-49a0-a1a6-a1fae3d5b0e9.png)
 
+![line](https://user-images.githubusercontent.com/33525453/172955363-a61a87c2-ca90-41f9-9da7-0343e5c1d1ec.png)
+
+**``GetStorageComponents``**  - This function will allow XInventoryManagerComponent to get StorageComponents.
+
+* ![image](https://user-images.githubusercontent.com/33525453/172957228-248d0915-ceba-4200-bbdb-d4f73e2a625b.png)
+
+* ![image](https://user-images.githubusercontent.com/33525453/172957338-106f6f79-637c-4a48-b260-a83cf2ad93d6.png)
+
+![line](https://user-images.githubusercontent.com/33525453/172955363-a61a87c2-ca90-41f9-9da7-0343e5c1d1ec.png)
+
+**``GetStorageComponent``**  - This function will allow XInventoryManagerComponent to get StorageComponent.
+
+* ![image](https://user-images.githubusercontent.com/33525453/172957444-283b6323-587b-40fb-b0b4-ddb368f96d25.png)
+
+* ![image](https://user-images.githubusercontent.com/33525453/172957504-5123445e-bb0b-4616-a9f9-ed08617d704f.png)
+
+
