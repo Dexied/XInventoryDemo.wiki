@@ -22,3 +22,7 @@ Great, now let's open our character or pawn again and add this component to it, 
 
 * ![image](https://user-images.githubusercontent.com/33525453/172953179-9932f25f-d9d9-4cb0-a0b3-0c8a43d3a5ee.png)
 
+![line](https://user-images.githubusercontent.com/33525453/172952815-49e51a05-d99c-4431-bf00-b5ffd1f172d3.png)
+
+Now move on to the next step!
+
