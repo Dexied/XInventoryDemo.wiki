@@ -1,4 +1,4 @@
-So now let's open a blueprint of your character or pawn.  For example, I will open my character from the demo project.
+So now let's open a blueprint of your character or pawn.  For example, I will open my character (BP_DemoPlayerCharacter) from the demo project.
 
 ![image](https://user-images.githubusercontent.com/33525453/172922793-021c172a-e67d-4133-860b-1b8f9c4fe954.png)
 
