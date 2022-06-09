@@ -18,6 +18,15 @@ After that click on Compile and then on Save.
 
 ![line](https://user-images.githubusercontent.com/33525453/172955363-a61a87c2-ca90-41f9-9da7-0343e5c1d1ec.png)
 
-Great, now you can see the list of features you need to override in your character or pawn
+Great, now you can see the list of functions you need to override in your character or pawn
 
 ![image](https://user-images.githubusercontent.com/33525453/172955872-a0978a1a-67a9-47f5-bfde-a52fe3ecb631.png)
+
+![line](https://user-images.githubusercontent.com/33525453/172955363-a61a87c2-ca90-41f9-9da7-0343e5c1d1ec.png)
+
+**``IsCanUseStorage``**  -  This function determines whether this character or pawn can use this StorageComponent. As an example, let's say that our character can use the BP_BagStorageComponent that we made and added.
+
+* ![image](https://user-images.githubusercontent.com/33525453/172956507-a1eba15d-c167-4be2-9c41-d084b703c4ce.png)
+
+* ![image](https://user-images.githubusercontent.com/33525453/172956620-e6c2c764-9b6e-49a0-a1a6-a1fae3d5b0e9.png)
+
