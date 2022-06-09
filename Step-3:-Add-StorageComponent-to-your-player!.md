@@ -18,3 +18,17 @@ I will name this component BP_BagStorageComponent. Open this component by double
 
 ![line](https://user-images.githubusercontent.com/33525453/172920322-b96a3346-e094-48f5-8eda-1b84c909d569.png)
 
+Now click on ClassDefaults and you will see the settings in the Details panel, which is usually on the right side of the screen.
+
+![image](https://user-images.githubusercontent.com/33525453/172921103-a3bca43c-ac20-4670-a97c-968ac0b618d2.png)
+
+![image](https://user-images.githubusercontent.com/33525453/172921313-cffcafcb-8a9d-4bcf-b36f-d1437c8c4078.png)
+
+![line](https://user-images.githubusercontent.com/33525453/172920322-b96a3346-e094-48f5-8eda-1b84c909d569.png)
+
+Find StorageSlots here and set the default number of slots. As an example, I will set 12 slots here.
+
+![image](https://user-images.githubusercontent.com/33525453/172921499-d705f154-1026-4030-9bf5-d749b787ec49.png)
+
+![image](https://user-images.githubusercontent.com/33525453/172921548-5a7cf82a-8b62-417f-bb03-09b73c11b128.png)
+
