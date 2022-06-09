@@ -46,4 +46,16 @@ Great, now you can see the list of functions you need to override in your charac
 
 * ![image](https://user-images.githubusercontent.com/33525453/172957504-5123445e-bb0b-4616-a9f9-ed08617d704f.png)
 
+![line](https://user-images.githubusercontent.com/33525453/172955363-a61a87c2-ca90-41f9-9da7-0343e5c1d1ec.png)
 
+**``GetDropItemRotation``**  - indicate the rotation of the item when it will drop from storage
+
+* ![image](https://user-images.githubusercontent.com/33525453/172958233-f7e3514e-a4cb-4809-a7c6-cc7bef29b59e.png)
+
+* ![image](https://user-images.githubusercontent.com/33525453/172958404-98878c05-4adf-4975-b75d-0672ed5c6193.png)
+
+![line](https://user-images.githubusercontent.com/33525453/172955363-a61a87c2-ca90-41f9-9da7-0343e5c1d1ec.png)
+
+**``GetDropItemLocation``**  - indicate the location of the item when it will drop from storage
+
+* ![image](https://user-images.githubusercontent.com/33525453/172958465-ce9db7a2-a239-4617-8249-43eac8f71206.png)
