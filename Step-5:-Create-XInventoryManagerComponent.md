@@ -7,3 +7,9 @@ So, let's create a new Blueprint that inherits from the XInventoryManagerCompone
 ![line](https://user-images.githubusercontent.com/33525453/172952815-49e51a05-d99c-4431-bf00-b5ffd1f172d3.png)
 
 ![image](https://user-images.githubusercontent.com/33525453/172952800-df7e66f0-80a1-4804-9378-9a396642dbbb.png)
+
+![line](https://user-images.githubusercontent.com/33525453/172952815-49e51a05-d99c-4431-bf00-b5ffd1f172d3.png)
+
+I will name this component BP_XInventoryManagerComponent
+
+![image](https://user-images.githubusercontent.com/33525453/172952949-0f14c96e-f66c-426b-83db-c09e690d6ab0.png)
