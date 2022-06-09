@@ -1,0 +1,17 @@
+XInventoryInterface is needed so that the XInventoryManagerComponent can interact with the StorageComponent or CraftComponent. You can use this interface to create your own rules, such as whether or not a player can use a specific StorageComponent.
+
+So let's open your character or pawn again. Then click on ClassSettings.
+
+![image](https://user-images.githubusercontent.com/33525453/172955298-3813e17f-627d-4098-8dab-e9ba6b29699d.png)
+
+![line](https://user-images.githubusercontent.com/33525453/172955363-a61a87c2-ca90-41f9-9da7-0343e5c1d1ec.png)
+
+Now add XInventoryInterface to the right side of the Details panel.
+
+![image](https://user-images.githubusercontent.com/33525453/172955541-bcb42297-9d4f-4724-a77f-f4f3ea016749.png)
+
+![line](https://user-images.githubusercontent.com/33525453/172955363-a61a87c2-ca90-41f9-9da7-0343e5c1d1ec.png)
+
+After that click on Compile and then on Save.
+
+![image](https://user-images.githubusercontent.com/33525453/172955633-e2f0cedf-4ab1-4168-86a6-30e242bfcec0.png)
