@@ -32,3 +32,9 @@ Find StorageSlots here and set the default number of slots. As an example, I wil
 
 ![image](https://user-images.githubusercontent.com/33525453/172921548-5a7cf82a-8b62-417f-bb03-09b73c11b128.png)
 
+![line](https://user-images.githubusercontent.com/33525453/172920322-b96a3346-e094-48f5-8eda-1b84c909d569.png)
+
+Great, now click Compile and then Save to save your changes, after that you can close this window and move on to the next step.
+
+![image](https://user-images.githubusercontent.com/33525453/172921896-f658eb10-871b-4558-bbe8-53bccec9cdb2.png)
+
