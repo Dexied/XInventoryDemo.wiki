@@ -15,3 +15,9 @@ Now add XInventoryInterface to the right side of the Details panel.
 After that click on Compile and then on Save.
 
 ![image](https://user-images.githubusercontent.com/33525453/172955633-e2f0cedf-4ab1-4168-86a6-30e242bfcec0.png)
+
+![line](https://user-images.githubusercontent.com/33525453/172955363-a61a87c2-ca90-41f9-9da7-0343e5c1d1ec.png)
+
+Great, now you can see the list of features you need to override in your character or pawn
+
+![image](https://user-images.githubusercontent.com/33525453/172955872-a0978a1a-67a9-47f5-bfde-a52fe3ecb631.png)
