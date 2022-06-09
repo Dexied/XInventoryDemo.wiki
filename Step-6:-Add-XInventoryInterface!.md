@@ -59,3 +59,13 @@ Great, now you can see the list of functions you need to override in your charac
 **``GetDropItemLocation``**  - indicate the location of the item when it will drop from storage
 
 * ![image](https://user-images.githubusercontent.com/33525453/172958465-ce9db7a2-a239-4617-8249-43eac8f71206.png)
+
+![line](https://user-images.githubusercontent.com/33525453/172955363-a61a87c2-ca90-41f9-9da7-0343e5c1d1ec.png)
+
+**``IsCanUseCraft``** **``GetCraftComponents``** **``GetCraftComponent``** **``GetDropCraftRotation``** **``GetDropCraftLocation``** - these functions are identical to the previous functions, only made for CraftComponent.
+
+![line](https://user-images.githubusercontent.com/33525453/172955363-a61a87c2-ca90-41f9-9da7-0343e5c1d1ec.png)
+
+**``GetXInventoryManagerComponent``**  - this function is for easier access to the XInventoryManagerComponent, for example when you want to get this component inside a widget.
+
+![image](https://user-images.githubusercontent.com/33525453/172958812-b19b5d20-4605-4ff9-9564-eecc914713ab.png)
