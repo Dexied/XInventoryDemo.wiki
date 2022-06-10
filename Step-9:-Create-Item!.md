@@ -15,3 +15,8 @@ The first Blueprint we will inherit from ItemObject.
 * ![image](https://user-images.githubusercontent.com/33525453/173147580-d2ef5f7e-aaf9-4bc0-b8af-4c430bb117a8.png)
 
 * ![image](https://user-images.githubusercontent.com/33525453/173147641-08c0b409-e6da-48f8-ad76-4ff84bd1341b.png)
+
+I will call this blueprint "BP_FoodItemObject".
+
+![image](https://user-images.githubusercontent.com/33525453/173147735-a638f20a-b308-49e4-b672-2d199fdfa6c6.png)
+
