@@ -20,3 +20,15 @@ I will call this blueprint "BP_FoodItemObject".
 
 ![image](https://user-images.githubusercontent.com/33525453/173147735-a638f20a-b308-49e4-b672-2d199fdfa6c6.png)
 
+![line](https://user-images.githubusercontent.com/33525453/173147375-65f55488-34fc-43d5-891d-2299922a2dcb.png)
+
+Now create a second blueprint here, which will be inherited from ItemData.
+
+* ![image](https://user-images.githubusercontent.com/33525453/173147949-95c929fb-6a89-41cf-98bd-daba34a1e812.png)
+
+* ![image](https://user-images.githubusercontent.com/33525453/173148008-f7413bdd-b37d-4ee3-ad27-55713f698a24.png)
+
+I will call this Blueprint "BP_FoodItemData"
+
+![image](https://user-images.githubusercontent.com/33525453/173148054-f342baba-c93c-449b-920c-ef791f4e5ef2.png)
+
