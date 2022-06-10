@@ -17,3 +17,10 @@ After that, open the Plugins/XInventoryContent/Blueprints folder
 Now you can see here BP_ItemPickupActor - I made this Actor for you to make it easier to understand how to create your own Pickup actors
 
 ![image](https://user-images.githubusercontent.com/33525453/173058561-8a11daf4-a3d0-4702-997a-64938fc7e76a.png)
+
+![line](https://user-images.githubusercontent.com/33525453/173057599-ec31b064-3589-4232-a260-e94b63460871.png)
+
+If you open BP_ItemPickupActor, you will see that there is Event_OnRepItemObject event. This event is called automatically at BeginPlay and when ItemObject changes. As an example, I made it so that after changing the ItemObject we will change the mesh of our PickupActor.
+
+![image](https://user-images.githubusercontent.com/33525453/173058972-a0181aec-4511-4d82-b2c2-55bec5317882.png)
+
