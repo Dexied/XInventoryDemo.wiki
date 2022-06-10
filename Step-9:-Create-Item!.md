@@ -61,3 +61,9 @@ For example, you can now quickly access this value using the previous function.
 ![image](https://user-images.githubusercontent.com/33525453/173156067-9171375e-9bf8-44e3-abb5-e1dc5df26fc7.png)
 
 ***
+
+![line](https://user-images.githubusercontent.com/33525453/173147375-65f55488-34fc-43d5-891d-2299922a2dcb.png)
+
+Now create a new folder called ``Apple``.
+
+![image](https://user-images.githubusercontent.com/33525453/173162178-6224c135-0643-4655-959f-bef60d1c521d.png)
