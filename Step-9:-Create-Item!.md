@@ -49,5 +49,11 @@ For example: in the future, you can quickly get information about your Food item
 
 ***
 
+![line](https://user-images.githubusercontent.com/33525453/173147375-65f55488-34fc-43d5-891d-2299922a2dcb.png)
+
+Now let's open the blueprint ``BP_FoodItemData``. Inside we add a variable ``FoodPerUse`` which will be of type ``integer``.
+
+![image](https://user-images.githubusercontent.com/33525453/173155849-ce509d63-ec9c-415c-a6d5-2ad0b33d5975.png)
+
 
 
