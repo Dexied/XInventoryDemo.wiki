@@ -67,3 +67,21 @@ For example, you can now quickly access this value using the previous function.
 Now create a new folder called ``Apple``.
 
 ![image](https://user-images.githubusercontent.com/33525453/173162178-6224c135-0643-4655-959f-bef60d1c521d.png)
+
+![line](https://user-images.githubusercontent.com/33525453/173147375-65f55488-34fc-43d5-891d-2299922a2dcb.png)
+
+In this folder we will create our new item ``Apple``
+
+***  
+
+* ![image](https://user-images.githubusercontent.com/33525453/173162401-6abc01ab-7907-4de2-940d-017dd06780b4.png)
+* ![image](https://user-images.githubusercontent.com/33525453/173162454-87d83eda-bbb1-4bae-bc87-f99197f379a5.png)
+
+I will call this blueprint ``BP_AppleItemObject``
+
+![image](https://user-images.githubusercontent.com/33525453/173162528-86d0edc9-c238-43fc-acb2-45007f61c4d6.png)
+
+***
+***
+
+
