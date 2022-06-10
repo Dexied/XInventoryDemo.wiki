@@ -7,3 +7,24 @@ Items usually consists of 4 files
 * **``CraftObject``** - This object is responsible for crafting the item. Here you can specify the necessary ingredients for ItemObject crafting.
 
 * **``ItemPickupActor``** -  This actor is necessary so that the ItemObject can be in the world (for example, so that it can be picked up by the player).
+
+![line](https://user-images.githubusercontent.com/33525453/173145473-acfffbce-218a-4ca0-912f-504e5cb3dae9.png)
+
+Usually you must initially create categories of items (for example: weapons, clothing, food, water, resources). Then the items will look like this
+
+* ItemObject
+* * WeaponItemObject
+* * WeaponItemData
+* * *  KnifeWeaponItemObject
+* * *  KnifeWeaponItemData
+
+* * ClothingItemObject
+* * ClothingItemData
+* * * HatClothingItemObject
+* * * HatClothingItemData
+* * * ShoesClothingItemObject
+* * * ShoesClothingItemData
+
+As you understood Weapon and Clothing will be the basis for the other items.
+
+![line](https://user-images.githubusercontent.com/33525453/173145473-acfffbce-218a-4ca0-912f-504e5cb3dae9.png)
