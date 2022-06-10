@@ -32,3 +32,13 @@ I will call this Blueprint "BP_FoodItemData"
 
 ![image](https://user-images.githubusercontent.com/33525453/173148054-f342baba-c93c-449b-920c-ef791f4e5ef2.png)
 
+![line](https://user-images.githubusercontent.com/33525453/173147375-65f55488-34fc-43d5-891d-2299922a2dcb.png)
+
+Now open BP_FoodItemObject and create a function inside that will come in handy in the future.
+
+I will call this function "GetCurrentFoodItemData"
+
+* ![image](https://user-images.githubusercontent.com/33525453/173154022-d048db9b-2b5d-423f-b61f-3f5878ee9645.png)
+
+* ![image](https://user-images.githubusercontent.com/33525453/173154097-6c830ee3-73c4-49b6-a41b-90a48bf4ef70.png)
+
