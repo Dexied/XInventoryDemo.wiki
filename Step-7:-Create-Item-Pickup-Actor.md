@@ -30,4 +30,12 @@ If you open BP_ItemPickupActor, you will see that there is Event_OnRepItemObject
 
 So. Let's create our own ItemPickupActor
 
+* ![image](https://user-images.githubusercontent.com/33525453/173068395-0ad7401e-1d18-4536-a5a4-943060d8c8f7.png)
 
+Let's inherit it from the BP Item Pickup Actor, since it already has a ready-to-use functionality. In the future, you can inherit directly from ItemPickupActor.
+
+* ![image](https://user-images.githubusercontent.com/33525453/173068538-6fc9f0d8-b7b9-4885-8e1e-a0a9338ced05.png)
+
+I will name it BP_DemoItemPickupActor
+
+* ![image](https://user-images.githubusercontent.com/33525453/173068936-6897a990-c51b-42ce-97f8-200efc64e726.png)
