@@ -1,2 +1,1 @@
-ItemPickupActor - этот актор необходим для того, чтобы ваш предмет мог существовать в мире, например, когда вы бросаете его из вашего StorageComponent.
-
+ItemPickupActor - this actor is necessary so that your item can exist in the world, for example, when you drop it from your StorageComponent.
