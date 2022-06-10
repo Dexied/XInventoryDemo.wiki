@@ -55,5 +55,9 @@ Now let's open the blueprint ``BP_FoodItemData``. Inside we add a variable ``Foo
 
 ![image](https://user-images.githubusercontent.com/33525453/173155849-ce509d63-ec9c-415c-a6d5-2ad0b33d5975.png)
 
+***
+For example, you can now quickly access this value using the previous function.
 
+![image](https://user-images.githubusercontent.com/33525453/173156067-9171375e-9bf8-44e3-abb5-e1dc5df26fc7.png)
 
+***
