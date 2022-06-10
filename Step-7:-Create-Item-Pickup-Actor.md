@@ -24,3 +24,5 @@ If you open BP_ItemPickupActor, you will see that there is Event_OnRepItemObject
 
 ![image](https://user-images.githubusercontent.com/33525453/173058972-a0181aec-4511-4d82-b2c2-55bec5317882.png)
 
+![line](https://user-images.githubusercontent.com/33525453/173057599-ec31b064-3589-4232-a260-e94b63460871.png)
+
