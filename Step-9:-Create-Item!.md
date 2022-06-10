@@ -82,6 +82,6 @@ I will call this blueprint ``BP_AppleItemObject``
 ![image](https://user-images.githubusercontent.com/33525453/173162528-86d0edc9-c238-43fc-acb2-45007f61c4d6.png)
 
 ***
-***
+
 
 
