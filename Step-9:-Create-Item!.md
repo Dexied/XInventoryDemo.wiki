@@ -42,3 +42,12 @@ I will call this function "GetCurrentFoodItemData"
 
 * ![image](https://user-images.githubusercontent.com/33525453/173154097-6c830ee3-73c4-49b6-a41b-90a48bf4ef70.png)
 
+***
+For example: in the future, you can quickly get information about your Food item.
+
+![image](https://user-images.githubusercontent.com/33525453/173154644-c29d23b0-7996-446e-89c9-e8e4b921d4f1.png)
+
+***
+
+
+
