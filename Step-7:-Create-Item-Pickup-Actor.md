@@ -11,3 +11,9 @@ In ContentBrowser, click on Settings and select ShowPluginContent to display the
 After that, open the Plugins/XInventoryContent/Blueprints folder
 
 ![image](https://user-images.githubusercontent.com/33525453/173058322-6cf9505f-a5d0-4974-af4d-ffe6f1a534f7.png)
+
+![line](https://user-images.githubusercontent.com/33525453/173057599-ec31b064-3589-4232-a260-e94b63460871.png)
+
+Now you can see here BP_ItemPickupActor - I made this Actor for you to make it easier to understand how to create your own Pickup actors
+
+![image](https://user-images.githubusercontent.com/33525453/173058561-8a11daf4-a3d0-4702-997a-64938fc7e76a.png)
