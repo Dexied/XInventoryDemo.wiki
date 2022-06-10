@@ -17,6 +17,8 @@ Usually you must initially create categories of items (for example: weapons, clo
 * * WeaponItemData
 * * *  KnifeWeaponItemObject
 * * *  KnifeWeaponItemData
+* * *  SwordWeaponItemObject
+* * *  SwordWeaponItemData
 
 * * ClothingItemObject
 * * ClothingItemData
