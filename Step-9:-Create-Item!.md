@@ -160,7 +160,7 @@ As an example, you can access this data in the future in this way!
 
 ***
 
-You can also drag the BP_DemoItemPickupActor, which we created in step 6, to the level and specify our BP_AppleItemObject in the settings there.
+You can also drag the BP_DemoItemPickupActor, which we created in step 7, to the level and specify our BP_AppleItemObject in the settings there.
 
 * ![12s](https://user-images.githubusercontent.com/33525453/173206512-86fda7e6-8252-41ab-a569-0012c015fa50.png)
 * ![image](https://user-images.githubusercontent.com/33525453/173206528-8ca42fe0-8354-47e1-9e5d-844f10eff0ba.png)
