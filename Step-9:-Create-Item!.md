@@ -132,3 +132,22 @@ You should now have three files
 ![image](https://user-images.githubusercontent.com/33525453/173206116-46cba5c3-0a94-4153-9b13-3a31fb1978a2.png)
 
 ***
+
+![line](https://user-images.githubusercontent.com/33525453/173147375-65f55488-34fc-43d5-891d-2299922a2dcb.png)
+
+Now let's open the ``BP_AppleItemObject`` blueprint and click to ClassDefaults.
+
+![image](https://user-images.githubusercontent.com/33525453/173206225-d9e12c17-6aa8-41eb-b29c-44577a1863a2.png)
+
+You will see settings like this.
+
+![image](https://user-images.githubusercontent.com/33525453/173206248-d2f82907-ea07-449e-9dda-9a597450ad37.png)
+
+Let's add our DataAsset here.
+
+![image](https://user-images.githubusercontent.com/33525453/173206269-214798c8-003e-483f-871e-ebbc6ed90261.png)
+
+Now change ``None`` to ``0``, because only numbers can be here. This field is responsible for the skin ID. 
+
+![image](https://user-images.githubusercontent.com/33525453/173206300-d7453eb4-fc39-48b6-8f92-2505a32106e4.png)
+
