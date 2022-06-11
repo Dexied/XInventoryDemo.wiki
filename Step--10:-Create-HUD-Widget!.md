@@ -43,3 +43,22 @@ If you click on ``Play`` and then click on ``B``, you will have your storage wid
 ![image](https://user-images.githubusercontent.com/33525453/173207108-aa81500a-4ef5-4b24-a8b0-2dd6b57d469e.png)
 
 ***
+
+There are several panels in total. Let me tell you about each one.
+
+
+1. ``W_StoragePanel`` - Needed to display the items from the StorageComponent.
+![image](https://user-images.githubusercontent.com/33525453/173207466-8a65cfaa-e467-49b4-8188-b1140ef07762.png)
+
+2. ``W_InventoryDropZone`` - This panel is needed so that you can drop items from the StorageComponent or CraftComponent.
+![image](https://user-images.githubusercontent.com/33525453/173207550-784e0304-c937-4461-86be-cdf199be9b8e.png)
+
+3. ``W_CraftCategoriesPanel`` - With this panel you can easily set up categories for crafting. Also, when you select an item for сraft, all panels ``W_CraftItemPanel`` will automatically show that item.
+![image](https://user-images.githubusercontent.com/33525453/173207607-4bdb23fc-2734-443f-ba8a-308b49bf8c97.png)
+
+
+
+
+
+
+***
