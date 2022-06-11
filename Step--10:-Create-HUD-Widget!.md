@@ -65,7 +65,7 @@ There are several panels in total. Let me tell you about each one.
 
 ***
 
-All these widgets are located in the ``XInventory Content/Widgets/`` folder. You can open them and see how they work.  You don't have to use these widgets, but they usually work for most projects.
+All these widgets are located in the ``Plugins/XInventory Content/Widgets/`` folder. You can open them and see how they work.  You don't have to use these widgets, but they usually work for most projects.
 
 ![image](https://user-images.githubusercontent.com/33525453/173207821-8ec16ab3-f145-4af0-9897-7273e7b8261d.png)
 
