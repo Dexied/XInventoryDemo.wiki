@@ -115,3 +115,20 @@ I'm going to set values like this.
 ***
 
 ![line](https://user-images.githubusercontent.com/33525453/173147375-65f55488-34fc-43d5-891d-2299922a2dcb.png)
+
+Now create a new DataAsset in the same folder
+
+* ![image](https://user-images.githubusercontent.com/33525453/173206057-ff4be3ee-e8ad-44ba-9b10-c3d46f5a9377.png)
+
+* ![image](https://user-images.githubusercontent.com/33525453/173206097-a7cc0131-0ba2-49be-894e-7fb1024028e2.png)
+
+I will name it ``BP_AppleItemData_Default``
+
+![image](https://user-images.githubusercontent.com/33525453/173206108-e12905e5-a887-486e-b675-bad4c6e3b8bd.png)
+
+***
+You should now have three files
+
+![image](https://user-images.githubusercontent.com/33525453/173206116-46cba5c3-0a94-4153-9b13-3a31fb1978a2.png)
+
+***
