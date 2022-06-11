@@ -37,3 +37,9 @@ You need to add this functionality, so you can show or hide the storage widget
 
 ![image](https://user-images.githubusercontent.com/33525453/173207053-53c90482-90ec-4d8a-bb1f-4cdf5f662797.png)
 
+***
+
+If you click on ``Play`` and then click on ``B``, you will have your storage widget open or closed.
+![image](https://user-images.githubusercontent.com/33525453/173207108-aa81500a-4ef5-4b24-a8b0-2dd6b57d469e.png)
+
+***
