@@ -101,3 +101,17 @@ You should have two files.
 
 ![image](https://user-images.githubusercontent.com/33525453/173205646-393d08f7-f2b5-4d9c-b392-8b7202d09ae8.png)
 
+In ``BP_AppleItemData`` you must set the default settings. Let's open it.  In the open window, click ClassDefaults and you will see the settings in the "Details" panel
+
+* ![image](https://user-images.githubusercontent.com/33525453/173205732-fb135c2a-a99f-439f-9626-480f765fef8c.png)
+
+* ![image](https://user-images.githubusercontent.com/33525453/173205856-59639d6a-27c4-4a55-bac9-e686e41d70c8.png)
+
+***
+I'm going to set values like this.
+
+![image](https://user-images.githubusercontent.com/33525453/173205845-14a9ab85-97fc-4a28-afd4-bafdc7238680.png)
+
+***
+
+![line](https://user-images.githubusercontent.com/33525453/173147375-65f55488-34fc-43d5-891d-2299922a2dcb.png)
