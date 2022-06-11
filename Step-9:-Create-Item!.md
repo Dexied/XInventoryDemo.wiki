@@ -160,4 +160,16 @@ As an example, you can access this data in the future in this way!
 
 ***
 
+You can also drag the BP_DemoItemPickupActor, which we created in step 6, to the level and specify our BP_AppleItemObject in the settings there.
+
+* ![12s](https://user-images.githubusercontent.com/33525453/173206512-86fda7e6-8252-41ab-a569-0012c015fa50.png)
+* ![image](https://user-images.githubusercontent.com/33525453/173206528-8ca42fe0-8354-47e1-9e5d-844f10eff0ba.png)
+
+Now when the game starts, this PickupActor that you moved to the level will store the ItemObject of the apple.
+
+![image](https://user-images.githubusercontent.com/33525453/173206577-a48ffb30-cf8e-4d4e-a24a-2ce441525696.png)
+
+
+***
+
 Compile all the Blueprints and save them and go to the next step.
