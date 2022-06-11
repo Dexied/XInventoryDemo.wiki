@@ -22,3 +22,18 @@ Check the box next to ``SizeToContent`` to display the panel correctly.
 
 ![15s](https://user-images.githubusercontent.com/33525453/173206861-c0e3f2cc-7b63-491b-9a7e-77fd4372856e.png)
 
+![line](https://user-images.githubusercontent.com/33525453/173206717-829d126b-0ce7-4482-85f2-7e7c29f38f16.png)
+
+As you can see there are a lot of settings here, I set these values.
+
+![image](https://user-images.githubusercontent.com/33525453/173206900-e4793bca-bf42-4e8a-80f6-42d20d59b745.png)
+
+![line](https://user-images.githubusercontent.com/33525453/173206717-829d126b-0ce7-4482-85f2-7e7c29f38f16.png)
+
+Great. Let's compile and save everything. 
+
+Now we need to open a blueprint of our character (I will open ``BP_DemoPlayerCharacter`` from this demo project).
+You need to add this functionality, so you can show or hide the storage widget
+
+![image](https://user-images.githubusercontent.com/33525453/173207053-53c90482-90ec-4d8a-bb1f-4cdf5f662797.png)
+
