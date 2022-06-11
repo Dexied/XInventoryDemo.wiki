@@ -1,0 +1,24 @@
+
+Let's create a new widget and name it ``W_DemoBag``.
+
+* ![image](https://user-images.githubusercontent.com/33525453/173206658-be2e4b95-e4de-46fe-b9a6-2a8b83bff877.png)
+* ![image](https://user-images.githubusercontent.com/33525453/173206709-1ef9aa98-146a-4641-a1eb-b621823390e7.png)
+
+![line](https://user-images.githubusercontent.com/33525453/173206717-829d126b-0ce7-4482-85f2-7e7c29f38f16.png)
+
+Now open ``W_DemoHUD``. In the open window add ``CanvasPanel``
+
+![13ss](https://user-images.githubusercontent.com/33525453/173206775-f2f0599c-c0bb-4557-b7b1-99a98d90f696.png)
+
+![line](https://user-images.githubusercontent.com/33525453/173206717-829d126b-0ce7-4482-85f2-7e7c29f38f16.png)
+
+Now find ``W_StoragePanel`` and drag it into the ``CanvasPanel``.
+
+![14s](https://user-images.githubusercontent.com/33525453/173206813-70ff8045-51c2-4269-9dad-af18278d2b5d.png)
+
+![line](https://user-images.githubusercontent.com/33525453/173206717-829d126b-0ce7-4482-85f2-7e7c29f38f16.png)
+
+Check the box next to ``SizeToContent`` to display the panel correctly.
+
+![15s](https://user-images.githubusercontent.com/33525453/173206861-c0e3f2cc-7b63-491b-9a7e-77fd4372856e.png)
+
