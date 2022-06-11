@@ -151,3 +151,13 @@ Now change ``None`` to ``0``, because only numbers can be here. This field is re
 
 ![image](https://user-images.githubusercontent.com/33525453/173206300-d7453eb4-fc39-48b6-8f92-2505a32106e4.png)
 
+![line](https://user-images.githubusercontent.com/33525453/173147375-65f55488-34fc-43d5-891d-2299922a2dcb.png)
+
+***
+As an example, you can access this data in the future in this way!
+
+![image](https://user-images.githubusercontent.com/33525453/173206367-822045e5-947e-4e64-acee-3fe1a0cef059.png)
+
+***
+
+Compile all the Blueprints and save them and go to the next step.
