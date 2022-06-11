@@ -83,5 +83,16 @@ I will call this blueprint ``BP_AppleItemObject``
 
 ***
 
+![line](https://user-images.githubusercontent.com/33525453/173147375-65f55488-34fc-43d5-891d-2299922a2dcb.png)
 
+Now create a new blueprint from ``BP_FoodItemData``
 
+* ![image](https://user-images.githubusercontent.com/33525453/173205431-0d0ca580-e123-4da4-9287-38f30bad5e68.png)
+
+* ![image](https://user-images.githubusercontent.com/33525453/173205459-e6c63b64-bbd2-48d1-934d-8b94939bd7e3.png)
+
+i  will name it ``BP_AppleItemData``
+
+![image](https://user-images.githubusercontent.com/33525453/173205499-f41f4cb6-a645-40e6-b57b-b1643ee5de16.png)
+
+![line](https://user-images.githubusercontent.com/33525453/173147375-65f55488-34fc-43d5-891d-2299922a2dcb.png)
