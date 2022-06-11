@@ -56,6 +56,12 @@ There are several panels in total. Let me tell you about each one.
 3. ``W_CraftCategoriesPanel`` - With this panel you can easily set up categories for crafting. Also, when you select an item for сraft, all panels ``W_CraftItemPanel`` will automatically show that item.
 ![image](https://user-images.githubusercontent.com/33525453/173207607-4bdb23fc-2734-443f-ba8a-308b49bf8c97.png)
 
+4. ``W_CraftItemPanel`` - This panel displays detailed information about the craft. It automatically changes when the player selects a new item in ``W_CraftCategoriesPanel``.
+![image](https://user-images.githubusercontent.com/33525453/173207713-45b3a22c-d143-4ade-b899-8d44b69e337a.png)
+
+5. ``W_CraftQueuePanel`` - This panel displays the kraft queue. You can change the craft queue using drag and drop.
+![image](https://user-images.githubusercontent.com/33525453/173207766-3fbd8986-5bc6-41eb-b9e0-9401db665918.png)
+
 
 
 
