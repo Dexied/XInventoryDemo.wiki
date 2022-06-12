@@ -1,4 +1,3 @@
-
 Let's create a new widget and name it ``W_DemoBag``.
 
 * ![image](https://user-images.githubusercontent.com/33525453/173206658-be2e4b95-e4de-46fe-b9a6-2a8b83bff877.png)
