@@ -69,3 +69,11 @@ Great, now you can see the list of functions you need to override in your charac
 **``GetXInventoryManagerComponent``**  - this function is for easier access to the XInventoryManagerComponent, for example when you want to get this component inside a widget.
 
 ![image](https://user-images.githubusercontent.com/33525453/172958812-b19b5d20-4605-4ff9-9564-eecc914713ab.png)
+
+![line](https://user-images.githubusercontent.com/33525453/172955363-a61a87c2-ca90-41f9-9da7-0343e5c1d1ec.png)
+
+**``IsSkinIDAvailable``**  - This function is used in some places. For example, when you call Server_CraftItem from XInventoryManagerComponent, this function will indicate if a certain SkinID is available to the player. Enable ``ReturnValue`` output variable.
+
+![image](https://user-images.githubusercontent.com/33525453/173716359-06e5e2c5-e98a-48e2-8e4a-0d275172faa9.png)
+
+
