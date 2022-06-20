@@ -64,3 +64,5 @@ Great, now let's override the function here from the interface ``OnPlayerInterac
 Now we need to add Item from the ``ItemPickupActor`` to the ``StorageComponent`` that is in our player.
 
 * ![image](https://user-images.githubusercontent.com/33525453/174568925-87fe95be-1dc4-4b10-b282-334bc55a8c61.png)
+
+![line](https://user-images.githubusercontent.com/33525453/174564331-fbeea3a0-6623-4a11-8638-13c2958674f8.png)
