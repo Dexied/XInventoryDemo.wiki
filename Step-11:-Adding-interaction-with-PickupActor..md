@@ -33,12 +33,34 @@ Now open our character blueprint ``BP_DemoPlayerCharacter`` and create events. N
 
 Now let's make it so that when we press the 'F' button we try to pick up an object.
 
-* ![image](https://user-images.githubusercontent.com/33525453/174566852-c1e3fb1c-a452-46dd-b59d-48f17a871d0e.png)
+* ![image](https://user-images.githubusercontent.com/33525453/174569228-cfe553bc-89c1-41dd-a9e7-dd73722f083d.png)
 
 * ![image](https://user-images.githubusercontent.com/33525453/174566884-5c6bce6f-b471-48f6-b64c-0a491b1093e9.png)
 
 ![line](https://user-images.githubusercontent.com/33525453/174564331-fbeea3a0-6623-4a11-8638-13c2958674f8.png)
 
-
-
+Now open our ItemPickupActor that we created in step 7 and go into ClassSettings there.
  
+* ![image](https://user-images.githubusercontent.com/33525453/174567382-09b23a42-a588-4c0e-aacf-beb854fe5343.png)
+
+Here you need to add your ``BP_DemoInteractionInterface`` in the ``Details`` panel
+
+* ![image](https://user-images.githubusercontent.com/33525453/174567612-10588dae-d936-4d8a-80cd-018b03cb9611.png)
+
+After that, click the ``Compile`` button
+
+![image](https://user-images.githubusercontent.com/33525453/174567911-3306f66c-7d62-4cca-8ef1-5d3ba1d76879.png)
+
+![line](https://user-images.githubusercontent.com/33525453/174564331-fbeea3a0-6623-4a11-8638-13c2958674f8.png)
+
+Great, now let's override the function here from the interface ``OnPlayerInteractWithActor``
+
+* ![image](https://user-images.githubusercontent.com/33525453/174568306-a460a29f-d686-4485-bd4c-7b682156d9d2.png)
+
+* ![image](https://user-images.githubusercontent.com/33525453/174568418-2f602866-c921-4873-be9e-d52f03b328d8.png)
+
+![line](https://user-images.githubusercontent.com/33525453/174564331-fbeea3a0-6623-4a11-8638-13c2958674f8.png)
+
+Now we need to add Item from the ``ItemPickupActor`` to the ``StorageComponent`` that is in our player.
+
+* ![image](https://user-images.githubusercontent.com/33525453/174568925-87fe95be-1dc4-4b10-b282-334bc55a8c61.png)
