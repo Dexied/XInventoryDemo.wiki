@@ -66,3 +66,5 @@ Now we need to add Item from the ``ItemPickupActor`` to the ``StorageComponent``
 * ![image](https://user-images.githubusercontent.com/33525453/174568925-87fe95be-1dc4-4b10-b282-334bc55a8c61.png)
 
 ![line](https://user-images.githubusercontent.com/33525453/174564331-fbeea3a0-6623-4a11-8638-13c2958674f8.png)
+
+Great, now compile and save everything. Now you can pick up items by pressing the "F" button
