@@ -19,15 +19,21 @@ Usually you must initially create categories of items (for example: weapons, clo
 * * WeaponItemData
 * * *  KnifeWeaponItemObject
 * * *  KnifeWeaponItemData
+* * * *  KnifeWeaponItemDataAsset_Skin0
+* * * *  KnifeWeaponItemDataAsset_Skin128
 * * *  SwordWeaponItemObject
 * * *  SwordWeaponItemData
+* * * *  SwordWeaponItemDataAsset_Skin0
 
 * * ClothingItemObject
 * * ClothingItemData
 * * * HatClothingItemObject
 * * * HatClothingItemData
+* * * *  HatClothingItemDataAsset_Skin0
 * * * ShoesClothingItemObject
 * * * ShoesClothingItemData
+* * * * ShoesClothingItemDataAsset_Skin0
+* * * * ShoesClothingItemDataAsset_Skin44
 
 As you understood Weapon and Clothing will be the basis for the other items. You can create, inherit as you like. The system is fully dynamic and allows you to add your own functionality.
 
