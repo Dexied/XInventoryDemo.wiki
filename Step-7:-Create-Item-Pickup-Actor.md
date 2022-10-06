@@ -42,13 +42,4 @@ I will name it BP_DemoItemPickupActor
 
 ![line](https://user-images.githubusercontent.com/33525453/173057599-ec31b064-3589-4232-a260-e94b63460871.png)
 
-Now we need to open our XInventoryManagerComponent (which we created in step 5) and set the default value in ClassDefaults.
-
-* ![image](https://user-images.githubusercontent.com/33525453/173069320-35a45d50-0f46-41c8-beb1-640c69cbb634.png)
-
-* ![image](https://user-images.githubusercontent.com/33525453/173069385-98f22fdc-4090-4f2d-9d60-4059ac6d65a9.png)
-
-In ItemPickupActorClass set our created BP_DemoItemPickupActor
-* ![image](https://user-images.githubusercontent.com/33525453/173069435-b326c924-5ce9-47a9-93bf-201230caa6e4.png)
-
 
