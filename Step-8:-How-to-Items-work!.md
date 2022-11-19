@@ -40,3 +40,20 @@ Usually you must initially create categories of items (for example: weapons, clo
 As you understood Weapon and Clothing will be the basis for the other items. You can create, inherit as you like. The system is fully dynamic and allows you to add your own functionality.
 
 ![line](https://user-images.githubusercontent.com/33525453/173145473-acfffbce-218a-4ca0-912f-504e5cb3dae9.png)
+
+**In UE5.1 it will look like this**
+
+* ItemObject
+* * WeaponItemObject
+* * *  KnifeWeaponItemObject
+* * * *  YellowKnifeWeaponItemObject
+* * * *  RedKnifeWeaponItemObject
+* * *  SwordWeaponItemObject
+* * * *  YellowSwordWeaponItemObject
+* * *  AxeWeaponItemObject
+
+* * ClothingItemObject
+* * * HatClothingItemObject
+* * * ShoesClothingItemObject
+* * * * RedShoesClothingItemObject
+* * * * BlueShoesClothingItemObject
