@@ -22,6 +22,8 @@ I will call this blueprint "BP_FoodItemObject".
 
 ![line](https://user-images.githubusercontent.com/33525453/173147375-65f55488-34fc-43d5-891d-2299922a2dcb.png)
 
+**REMOVED IN 5.1. All data is now stored in ItemObject.**
+
 Now create a second blueprint here, which will be inherited from ItemData.
 
 * ![image](https://user-images.githubusercontent.com/33525453/173147949-95c929fb-6a89-41cf-98bd-daba34a1e812.png)
