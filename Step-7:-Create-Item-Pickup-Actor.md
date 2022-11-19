@@ -43,3 +43,10 @@ I will name it BP_DemoItemPickupActor
 ![line](https://user-images.githubusercontent.com/33525453/173057599-ec31b064-3589-4232-a260-e94b63460871.png)
 
 
+If you move the BP_DemoItemPickupActor to a level, you will see these settings:
+
+![image](https://user-images.githubusercontent.com/33525453/202835049-0755b538-dfc1-4021-a445-e6e999310c2a.png)
+
+![image](https://user-images.githubusercontent.com/33525453/202835053-d47d2f1a-6535-4aab-9371-57415b3564e0.png)
+
+Here you can specify which item will be in this PickupActor, and you can also specify InitAttributes that will set this item's default values.  InitAttributes will automatically find the variable named PropertyName and then set the value, if possible. 
