@@ -17,8 +17,6 @@ Usually you must initially create categories of items (for example: weapons, clo
 
 ![line](https://user-images.githubusercontent.com/33525453/173145473-acfffbce-218a-4ca0-912f-504e5cb3dae9.png)
 
-**In UE5.1 it will look like this**
-
 * ItemObject
 * * WeaponItemObject
 * * *  KnifeWeaponItemObject
