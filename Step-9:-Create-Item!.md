@@ -20,49 +20,6 @@ I will call this blueprint "BP_FoodItemObject".
 
 ![image](https://user-images.githubusercontent.com/33525453/173147735-a638f20a-b308-49e4-b672-2d199fdfa6c6.png)
 
-![line](https://user-images.githubusercontent.com/33525453/173147375-65f55488-34fc-43d5-891d-2299922a2dcb.png)
-
-**REMOVED IN 5.1. All data is now stored in ItemObject.**
-
-Now create a second blueprint here, which will be inherited from ItemData.
-
-* ![image](https://user-images.githubusercontent.com/33525453/173147949-95c929fb-6a89-41cf-98bd-daba34a1e812.png)
-
-* ![image](https://user-images.githubusercontent.com/33525453/173148008-f7413bdd-b37d-4ee3-ad27-55713f698a24.png)
-
-I will call this Blueprint "BP_FoodItemData"
-
-![image](https://user-images.githubusercontent.com/33525453/173148054-f342baba-c93c-449b-920c-ef791f4e5ef2.png)
-
-![line](https://user-images.githubusercontent.com/33525453/173147375-65f55488-34fc-43d5-891d-2299922a2dcb.png)
-
-Now open BP_FoodItemObject and create a function inside that will come in handy in the future.
-
-I will call this function "GetCurrentFoodItemData"
-
-* ![image](https://user-images.githubusercontent.com/33525453/173154022-d048db9b-2b5d-423f-b61f-3f5878ee9645.png)
-
-* ![image](https://user-images.githubusercontent.com/33525453/173154097-6c830ee3-73c4-49b6-a41b-90a48bf4ef70.png)
-
-***
-For example: in the future, you can quickly get information about your Food item.
-
-![image](https://user-images.githubusercontent.com/33525453/173154644-c29d23b0-7996-446e-89c9-e8e4b921d4f1.png)
-
-***
-
-![line](https://user-images.githubusercontent.com/33525453/173147375-65f55488-34fc-43d5-891d-2299922a2dcb.png)
-
-Now let's open the blueprint ``BP_FoodItemData``. Inside we add a variable ``FoodPerUse`` which will be of type ``integer``.
-
-![image](https://user-images.githubusercontent.com/33525453/173155849-ce509d63-ec9c-415c-a6d5-2ad0b33d5975.png)
-
-***
-For example, you can now quickly access this value using the previous function.
-
-![image](https://user-images.githubusercontent.com/33525453/173156067-9171375e-9bf8-44e3-abb5-e1dc5df26fc7.png)
-
-***
 
 ![line](https://user-images.githubusercontent.com/33525453/173147375-65f55488-34fc-43d5-891d-2299922a2dcb.png)
 
