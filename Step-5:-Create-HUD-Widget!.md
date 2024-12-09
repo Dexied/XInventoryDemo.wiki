@@ -46,20 +46,11 @@ If you click on ``Play`` and then click on ``B``, you will have your storage wid
 There are several panels in total. Let me tell you about each one.
 
 
-1. ``W_StoragePanel`` - Needed to display the items from the StorageComponent.
+1. ``W_XInventoryPanel`` - Needed to display the items from the XInventoryComponent.
 ![image](https://user-images.githubusercontent.com/33525453/173207466-8a65cfaa-e467-49b4-8188-b1140ef07762.png)
 
-2. ``W_InventoryDropZone`` - This panel is needed so that you can drop items from the StorageComponent or CraftComponent.
+2. ``W_InventoryDropZone`` - This panel is needed so that you can drop items from the XInventoryComponent.
 ![image](https://user-images.githubusercontent.com/33525453/173207550-784e0304-c937-4461-86be-cdf199be9b8e.png)
-
-3. ``W_CraftCategoriesPanel`` - With this panel you can easily set up categories for crafting. Also, when you select an item for сraft, all panels ``W_CraftItemPanel`` will automatically show that item.
-![image](https://user-images.githubusercontent.com/33525453/173207607-4bdb23fc-2734-443f-ba8a-308b49bf8c97.png)
-
-4. ``W_CraftItemPanel`` - This panel displays detailed information about the craft. It automatically changes when the player selects a new item in ``W_CraftCategoriesPanel``.
-![image](https://user-images.githubusercontent.com/33525453/173207713-45b3a22c-d143-4ade-b899-8d44b69e337a.png)
-
-5. ``W_CraftQueuePanel`` - This panel displays the сraft queue. You can change the craft queue using drag and drop.
-![image](https://user-images.githubusercontent.com/33525453/173207766-3fbd8986-5bc6-41eb-b9e0-9401db665918.png)
 
 
 ***
