@@ -1,6 +1,6 @@
 Welcome to the XInventoryDemo wiki!
 
-First, you need to buy the XInventory plugin in the Unreal Engine Marketplace: [XInventory plugin page](https://www.unrealengine.com/marketplace/en-US/product/261dcf1a4cd2441493a9d59996d07825)
+First, you need to buy the XInventory plugin in the Unreal Engine Marketplace: [XInventory on FAB](https://www.fab.com/listings/9da061b6-b05f-4cd3-bbb9-76c9c004cf1d)
 
 On the right, you can switch between the documentation steps. 
 
