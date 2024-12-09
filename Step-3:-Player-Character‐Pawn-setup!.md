@@ -1,6 +1,6 @@
-Add 1 XInventoryManger component to your Player Pawn/Character!
+Add XInventoryManger component to your Player Pawn/Character!
 
-You can then add multiple XInventoryComponents and rename them! For example I will make 2 components (XInventoryComponent_Bag, XInventoryComponent_Hotbar)! 
+Then you can then add multiple XInventoryComponents and rename them! For example I will make 2 components (XInventoryComponent_Bag, XInventoryComponent_Hotbar)! 
 
 ![image](https://github.com/user-attachments/assets/4b4b86ba-dfb8-4585-9c3d-c844426e1c9a)
 
@@ -28,6 +28,9 @@ Set the name, tag, and number of slots in each XInventoryComponent you add to yo
 ![image](https://github.com/user-attachments/assets/5f8536cc-910e-4768-a00b-0e1997cbc2d0)
 
 ***
+
+
+![image](https://github.com/user-attachments/assets/5e9e4eb1-4f04-405a-bc73-94e1398e001a)
 
 
 
