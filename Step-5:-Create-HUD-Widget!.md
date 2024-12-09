@@ -20,7 +20,7 @@ There are several panels in total. Let me tell you about each one.
 1. ``W_XInventoryPanel`` - Needed to display the items from the XInventoryComponent.
 ![image](https://user-images.githubusercontent.com/33525453/173207466-8a65cfaa-e467-49b4-8188-b1140ef07762.png)
 
-2. ``W_InventoryDropZone`` - This panel is needed so that you can drop items from the XInventoryComponent.
+2. ``W_XInventoryDropZone`` - This panel is needed so that you can drop items from the XInventoryComponent.
 ![image](https://user-images.githubusercontent.com/33525453/173207550-784e0304-c937-4461-86be-cdf199be9b8e.png)
 
 
