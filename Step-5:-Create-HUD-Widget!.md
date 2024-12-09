@@ -1,45 +1,16 @@
-Let's create a new widget and name it ``W_DemoBag``.
+Open your HUD Widget and add XInventoryPanel to it:
 
-* ![image](https://user-images.githubusercontent.com/33525453/173206658-be2e4b95-e4de-46fe-b9a6-2a8b83bff877.png)
-* ![image](https://user-images.githubusercontent.com/33525453/173206709-1ef9aa98-146a-4641-a1eb-b621823390e7.png)
-
-![line](https://user-images.githubusercontent.com/33525453/173206717-829d126b-0ce7-4482-85f2-7e7c29f38f16.png)
-
-Now open ``W_DemoHUD``. In the open window add ``CanvasPanel``
-
-![13ss](https://user-images.githubusercontent.com/33525453/173206775-f2f0599c-c0bb-4557-b7b1-99a98d90f696.png)
-
-![line](https://user-images.githubusercontent.com/33525453/173206717-829d126b-0ce7-4482-85f2-7e7c29f38f16.png)
-
-Now find ``W_XInventoryPanel`` and drag it into the ``CanvasPanel``.
-
-![14s](https://user-images.githubusercontent.com/33525453/173206813-70ff8045-51c2-4269-9dad-af18278d2b5d.png)
-
-![line](https://user-images.githubusercontent.com/33525453/173206717-829d126b-0ce7-4482-85f2-7e7c29f38f16.png)
-
-Check the box next to ``SizeToContent`` to display the panel correctly.
-
-![15s](https://user-images.githubusercontent.com/33525453/173206861-c0e3f2cc-7b63-491b-9a7e-77fd4372856e.png)
-
-![line](https://user-images.githubusercontent.com/33525453/173206717-829d126b-0ce7-4482-85f2-7e7c29f38f16.png)
-
-As you can see there are a lot of settings here, I set these values.
-
-![image](https://user-images.githubusercontent.com/33525453/173206900-e4793bca-bf42-4e8a-80f6-42d20d59b745.png)
-
-![line](https://user-images.githubusercontent.com/33525453/173206717-829d126b-0ce7-4482-85f2-7e7c29f38f16.png)
-
-Great. Let's compile and save everything. 
-
-Now we need to open a blueprint of our character (I will open ``BP_DemoPlayerCharacter`` from this demo project).
-You need to add this functionality, so you can show or hide the storage widget
-
-![image](https://user-images.githubusercontent.com/33525453/173207053-53c90482-90ec-4d8a-bb1f-4cdf5f662797.png)
+![image](https://github.com/user-attachments/assets/16236f23-fa78-4a96-9488-357a26aea49d)
 
 ***
 
-If you click on ``Play`` and then click on ``B``, you will have your storage widget open or closed.
-![image](https://user-images.githubusercontent.com/33525453/173207108-aa81500a-4ef5-4b24-a8b0-2dd6b57d469e.png)
+In the XInventoryPanel settings, you must specify XInventoryComponentTag! This is the same Tag you specified in your Player Character/Pawn in XInventoryComponent!
+
+![image](https://github.com/user-attachments/assets/d3b175bc-601e-4036-8f17-34f90194c809)
+
+Therefore, it is important to specify a different Tag in the XInventoryComponent you add to the player. The widget will automatically find the XInventoryComponent depending on the Tag you specified! If you want to specify an XInventoryComponent manually for a specific XInventoryPanel widget, you must call the RebuildWithXInventoryComponent function from XInventoryPanel!
+
+![image](https://github.com/user-attachments/assets/a69efcba-a315-49c8-b76b-fc4d9ec2739f)
 
 ***
 
