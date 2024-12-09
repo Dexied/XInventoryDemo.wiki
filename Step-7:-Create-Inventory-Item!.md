@@ -78,3 +78,7 @@ You can also specify InitAttributes in your PickupActor on a level, such as Item
 ![image](https://github.com/user-attachments/assets/bd245cd6-e18a-4a46-83d5-2862877c7de6)
 
 ***
+
+In your XInventoryItemObject Blueprint you can change some rules, like whether objects can be combined, or what should happen after combining items, etc! By default, items can be combined if their classes are the same!
+
+![image](https://github.com/user-attachments/assets/8847a28b-7949-429c-b9f9-5c7685282259)
