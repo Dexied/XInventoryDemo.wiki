@@ -29,8 +29,11 @@ Set the name, tag, and number of slots in each XInventoryComponent you add to yo
 
 ***
 
+You can track changes to an XInventoryComponent using these Delegate! For example, when an item was added or removed from the inventory! Or when inventory slots have been updated!
 
 ![image](https://github.com/user-attachments/assets/5e9e4eb1-4f04-405a-bc73-94e1398e001a)
+
+***
 
 
 
