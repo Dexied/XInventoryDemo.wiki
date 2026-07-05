@@ -10,3 +10,5 @@ There are also objects:
 1. **``XInventoryItemObject``** - This is the item that is stored in the XInventoryComponent in the XInventoryItemObjects array. 
 2. **``XInventoryItemData``** - DataAsset of subject data that does not change in runtime! This is also used to save memory! 
 3. **``XInventoryLootData``** - DataAsset that can generate items (XInventoryItemObject)! For example you want to make loot drop based on drop chance!
+
+4. XInventoryHealthItemObject - a new object was added in version 5.8. This is an object inherited from XInventoryItemObject that stores replicated ItemHealth and MaxItemHealth variables. By default, it can't be combined with other items (but you can override the function). Perfect for items like weapons or clothing!
